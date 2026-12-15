@@ -1,0 +1,28 @@
+QMainWindow, QStackedWidget, QStatusBar { background: #f0f4f8; }
+QWidget { font: 15px "Segoe UI", "DejaVu Sans"; color: #162e4d; }
+QFrame#panel { background: white; border: 1px solid #d5e0ec; border-radius: 18px; }
+QLabel#kicker { font-size: 13px; font-weight: 700; color: #2f58c5; letter-spacing: 1.6px; }
+QLabel#title { font-size: 34px; font-weight: 700; color: #14294b; }
+QLabel#subhead { font-size: 19px; font-weight: 600; }
+QLabel#muted { font-size: 14px; color: #536986; font-weight: 600; }
+QLineEdit, QDateTimeEdit { background: #fff; padding: 10px 12px; border: 1px solid #c4cfdf; border-radius: 7px; }
+QLineEdit:focus, QDateTimeEdit:focus { border-color: #284ed2; }
+QPushButton { font-weight: 600; background: #224bc5; color: white; padding: 11px 15px; border-radius: 8px; }
+QPushButton:hover { background: #193ca6; }
+QPushButton:disabled { background: #d7e0ef; color: #64748e; }
+QPushButton:focus { outline: 2px solid #609ee0; }
+QPushButton#quiet { color: #264cb5; background: transparent; padding: 10px; }
+QPushButton#quiet:hover { background: #e2eaf9; }
+QPushButton#cancel { background: #ad363a; }
+QPushButton#cancel:hover { background: #962126; }
+QPushButton#space { font-family: "Consolas", monospace; font-weight: 600; padding: 0; min-height: 34px; border-radius: 6px; }
+QPushButton#space, QLabel#open { color: #126154; background: #d9f4ec; }
+QPushButton#space:hover { background: #b6e7d9; }
+QPushButton#space:checked, QLabel#chosen { background: #224bc5; color: white; }
+QPushButton#space:disabled, QLabel#busy { background: #edf0f5; color: #69798f; }
+QLabel#open, QLabel#chosen, QLabel#busy { padding: 4px 9px; font-size: 13px; border-radius: 6px; }
+QStatusBar::item { border: none; }
+QLabel#feedback { padding: 3px 30px 8px; font-weight: 600; }
+QListWidget { border: none; background: white; }
+QListWidget::item { border-bottom: 1px solid #dce5ef; padding: 17px; }
+QListWidget::item:selected { background: #e6edff; color: #132d61; }

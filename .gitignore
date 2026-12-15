@@ -1,0 +1,14 @@
+*.db
+*.db-*
+*.sqlite*
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+*.pyproject.user
